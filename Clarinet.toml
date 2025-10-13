@@ -9,6 +9,10 @@ requirements = []
 path = 'contracts/Grain-Warehouse-Receipt-Finance.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.receipt-transfer]
+path = 'contracts/receipt-transfer.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
