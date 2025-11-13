@@ -1,0 +1,31 @@
+[project]
+name = 'Grain-Warehouse-Receipt-Finance'
+description = ''
+authors = []
+telemetry = true
+cache_dir = '.\.cache'
+requirements = []
+[contracts.Grain-Warehouse-Receipt-Finance]
+path = 'contracts/Grain-Warehouse-Receipt-Finance.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.receipt-transfer]
+path = 'contracts/receipt-transfer.clar'
+clarity_version = 3
+epoch = 3.1
+[contracts.quality-insurance]
+path = 'contracts/quality-insurance.clar'
+clarity_version = 3
+epoch = 3.1
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
